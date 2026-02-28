@@ -1,0 +1,1 @@
+This project applies machine learning techniques to healthcare data for predicting heart disease risk. The workflow includes data preprocessing, visualization, model training, evaluation, and prediction using Scikit-learn. The system demonstrates how AI can assist healthcare decision-making through predictive analytics.
